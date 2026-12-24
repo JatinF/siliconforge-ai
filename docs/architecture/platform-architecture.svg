@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1860 1460" width="1860" height="1460" style="background:#FFFFFF;font-family:'Segoe UI',Inter,system-ui,-apple-system,sans-serif;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1860 1460" width="1860" height="1460" style="background:#FFFFFF;font-family:'Segoe UI',Inter,system-ui,-apple-system,sans-serif;" role="img">
+  <title>SiliconForge AI seven-plane platform architecture</title>
 <defs>
   <marker id="arrow-app" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/></marker>
   <marker id="arrow-orch" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/></marker>
@@ -28,48 +29,48 @@
 <rect x="30" y="1088" width="1800" height="176" rx="10" fill="#F8FAFC" fill-opacity="0.45" stroke="#475569" stroke-opacity="0.45" stroke-width="1.5"/>
 <text x="52" y="1112" font-size="12" font-weight="700" letter-spacing="0.8" fill="#1E293B">7. PLATFORM &amp; RELIABILITY PLANE</text>
 <line x1="915" y1="686" x2="915" y2="866" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
-<path d="M 330 216 C 330 254, 320 254, 320 292" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-app)"/>
-<rect x="286" y="239" width="78" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#2563EB" stroke-opacity="0.35"/>
-<text x="325" y="251" text-anchor="middle" font-size="10" font-weight="600" fill="#1E3A8A">HTTPS / SSE</text>
-<path d="M 920 216 C 920 254, 900 254, 900 292" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-app)"/>
-<rect x="865" y="239" width="90" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#2563EB" stroke-opacity="0.35"/>
-<text x="910" y="251" text-anchor="middle" font-size="10" font-weight="600" fill="#1E3A8A">API Key / JWT</text>
-<path d="M 1520 216 C 1520 336, 1585 336, 1585 456" fill="none" stroke="#D97706" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-tool)"/>
-<rect x="1525" y="321" width="54" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#D97706" stroke-opacity="0.35"/>
-<text x="1552" y="333" text-anchor="middle" font-size="10" font-weight="600" fill="#78350F">MCP 2.x</text>
+<path d="M520 216 V292" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-app)" stroke-linejoin="round"/>
+<rect x="481" y="235" width="78" height="16" rx="4" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.35"/>
+<text x="520" y="247" text-anchor="middle" font-size="10" font-weight="600" fill="#1E3A8A">HTTPS / SSE</text>
+<path d="M900 216 V292" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-app)" stroke-linejoin="round"/>
+<rect x="855" y="235" width="90" height="16" rx="4" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.35"/>
+<text x="900" y="247" text-anchor="middle" font-size="10" font-weight="600" fill="#1E3A8A">API Key / JWT</text>
+<path d="M1700 216 V225 H1810 V437 H1700 V456" fill="none" stroke="#D97706" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-tool)" stroke-linejoin="round"/>
+<rect x="1728" y="429" width="54" height="16" rx="4" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.35"/>
+<text x="1755" y="441" text-anchor="middle" font-size="10" font-weight="600" fill="#78350F">MCP 2.x</text>
 <path d="M 580 335 L 620 335" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-sec)"/>
 <path d="M 1180 335 L 1220 335" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-sec)"/>
-<path d="M 1510 378 C 1510 417, 270 417, 270 456" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-orch)"/>
-<rect x="836" y="402" width="108" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#7C3AED" stroke-opacity="0.35"/>
-<text x="890" y="414" text-anchor="middle" font-size="10" font-weight="600" fill="#4C1D95">Execute / Resume</text>
-<path d="M 1510 378 C 1510 417, 680 417, 680 456" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-orch)"/>
-<rect x="1047" y="402" width="96" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#7C3AED" stroke-opacity="0.35"/>
-<text x="1095" y="414" text-anchor="middle" font-size="10" font-weight="600" fill="#4C1D95">Runtime Select</text>
-<path d="M 480 537 L 880 537" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-orch)"/>
+<path d="M1510 378 V407 H270 V456" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-orch)" stroke-linejoin="round"/>
+<rect x="216" y="426" width="108" height="16" rx="4" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.35"/>
+<text x="270" y="438" text-anchor="middle" font-size="10" font-weight="600" fill="#4C1D95">Execute / Resume</text>
+<path d="M1510 378 V407 H680 V456" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-orch)" stroke-linejoin="round"/>
+<rect x="632" y="426" width="96" height="16" rx="4" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.35"/>
+<text x="680" y="438" text-anchor="middle" font-size="10" font-weight="600" fill="#4C1D95">Runtime Select</text>
+<path d="M440 618 V627 H950 V618" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-orch)" stroke-linejoin="round"/>
 <path d="M 860 537 L 880 537" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-orch)"/>
-<path d="M 1350 537 C 1350 517, 1370 517, 1370 497" fill="none" stroke="#D97706" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-tool)"/>
-<path d="M 1115 618 C 1115 658, 280 658, 280 698" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-ai)"/>
-<rect x="655" y="643" width="84" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#0D9488" stroke-opacity="0.35"/>
-<text x="697" y="655" text-anchor="middle" font-size="10" font-weight="600" fill="#115E59">LLM Requests</text>
-<path d="M 1115 618 C 1115 658, 1155 658, 1155 698" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-data)"/>
-<rect x="1099" y="643" width="72" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#16A34A" stroke-opacity="0.35"/>
-<text x="1135" y="655" text-anchor="middle" font-size="10" font-weight="600" fill="#14532D">Tenant RAG</text>
-<path d="M 500 778 C 500 756, 520 756, 520 735" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-ai)"/>
-<path d="M 280 858 C 280 821, 705 821, 705 784" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-opacity="0.78" stroke-dasharray="5 4" marker-end="url(#arrow-ai)"/>
-<path d="M 1370 778 C 1370 756, 1390 756, 1390 735" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-data)"/>
-<path d="M 1155 858 C 1155 821, 1595 821, 1595 784" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-opacity="0.78" stroke-dasharray="5 4" marker-end="url(#arrow-data)"/>
-<path d="M 270 618 C 270 777, 735 777, 735 936" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-data)"/>
-<rect x="463" y="762" width="78" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#16A34A" stroke-opacity="0.35"/>
-<text x="502" y="774" text-anchor="middle" font-size="10" font-weight="600" fill="#14532D">Checkpoints</text>
-<path d="M 1510 378 C 1510 657, 275 657, 275 936" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-sec)"/>
-<rect x="823" y="642" width="138" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#DC2626" stroke-opacity="0.35"/>
-<text x="892" y="654" text-anchor="middle" font-size="10" font-weight="600" fill="#7F1D1D">Fail-Closed Ownership</text>
-<path d="M 900 378 C 900 657, 1185 657, 1185 936" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-sec)"/>
-<rect x="982" y="642" width="120" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#DC2626" stroke-opacity="0.35"/>
-<text x="1042" y="654" text-anchor="middle" font-size="10" font-weight="600" fill="#7F1D1D">Hash-Chained Audit</text>
-<path d="M 1585 618 C 1585 777, 1610 777, 1610 936" fill="none" stroke="#475569" stroke-width="1.8" stroke-opacity="0.78" stroke-dasharray="5 4" marker-end="url(#arrow-infra)"/>
-<rect x="1576" y="762" width="42" height="16" rx="4" fill="#FFFFFF" fill-opacity="0.92" stroke="#475569" stroke-opacity="0.35"/>
-<text x="1597" y="774" text-anchor="middle" font-size="10" font-weight="600" fill="#1E293B">Queue</text>
+<path d="M1350 497 H1370" fill="none" stroke="#D97706" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-tool)" stroke-linejoin="round"/>
+<path d="M1060 618 V654 H484 V698" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-ai)" stroke-linejoin="round"/>
+<rect x="655" y="646" width="84" height="16" rx="4" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.35"/>
+<text x="697" y="658" text-anchor="middle" font-size="10" font-weight="600" fill="#115E59">LLM Requests</text>
+<path d="M1155 618 V698" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-data)" stroke-linejoin="round"/>
+<rect x="1119" y="646" width="72" height="16" rx="4" fill="#FFFFFF" stroke="#16A34A" stroke-opacity="0.35"/>
+<text x="1155" y="658" text-anchor="middle" font-size="10" font-weight="600" fill="#14532D">Tenant RAG</text>
+<path d="M500 735 H520" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-ai)" stroke-linejoin="round"/>
+<path d="M500 821 H520" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-opacity="0.78" stroke-dasharray="5 4" marker-end="url(#arrow-ai)" stroke-linejoin="round"/>
+<path d="M1370 735 H1390" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-data)" stroke-linejoin="round"/>
+<path d="M1370 821 H1390" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-opacity="0.78" stroke-dasharray="5 4" marker-end="url(#arrow-data)" stroke-linejoin="round"/>
+<path d="M60 580 H45 V903 H735 V936" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-data)" stroke-linejoin="round"/>
+<rect x="561" y="895" width="78" height="16" rx="4" fill="#FFFFFF" stroke="#16A34A" stroke-opacity="0.35"/>
+<text x="600" y="907" text-anchor="middle" font-size="10" font-weight="600" fill="#14532D">Checkpoints</text>
+<path d="M1650 378 V388 H1824 V887 H275 V936" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-sec)" stroke-linejoin="round"/>
+<rect x="571" y="879" width="138" height="16" rx="4" fill="#FFFFFF" stroke="#DC2626" stroke-opacity="0.35"/>
+<text x="640" y="891" text-anchor="middle" font-size="10" font-weight="600" fill="#7F1D1D">Fail-Closed Ownership</text>
+<path d="M870 378 V637 H903 V905 H1185 V936" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-opacity="0.78" marker-end="url(#arrow-sec)" stroke-linejoin="round"/>
+<rect x="1000" y="897" width="120" height="16" rx="4" fill="#FFFFFF" stroke="#DC2626" stroke-opacity="0.35"/>
+<text x="1060" y="909" text-anchor="middle" font-size="10" font-weight="600" fill="#7F1D1D">Hash-Chained Audit</text>
+<path d="M1800 583 H1810 V912 H1610 V936" fill="none" stroke="#475569" stroke-width="1.8" stroke-opacity="0.78" stroke-dasharray="5 4" marker-end="url(#arrow-infra)" stroke-linejoin="round"/>
+<rect x="1691" y="904" width="42" height="16" rx="4" fill="#FFFFFF" stroke="#475569" stroke-opacity="0.35"/>
+<text x="1712" y="916" text-anchor="middle" font-size="10" font-weight="600" fill="#1E293B">Queue</text>
 <rect x="60" y="142" width="540" height="74" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8" filter="url(#card-shadow)"/>
 <rect x="60" y="142" width="6" height="74" rx="3" fill="#2563EB"/>
 <rect x="76" y="154" width="36" height="24" rx="5" fill="#DBEAFE" stroke="#2563EB" stroke-opacity="0.4"/>
@@ -158,7 +159,7 @@
 <rect x="1370" y="456" width="6" height="82" rx="3" fill="#D97706"/>
 <rect x="1386" y="468" width="36" height="24" rx="5" fill="#FEF3C7" stroke="#D97706" stroke-opacity="0.4"/>
 <text x="1404" y="484" text-anchor="middle" font-size="11" font-weight="700" fill="#78350F">HW</text>
-<text x="1432" y="485" font-size="13.5" font-weight="700" fill="#0F172A">Hardware/EDA Engine &amp; MCP 2.x Server</text>
+<text x="1432" y="485" font-size="13.5" font-weight="700" fill="#0F172A" textLength="244" lengthAdjust="spacingAndGlyphs">Hardware/EDA Engine &amp; MCP 2.x Server</text>
 <rect x="1690" y="466" width="100" height="18" rx="9" fill="#DCFCE7"/>
 <text x="1740" y="478.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#15803D">VERIFIED LOCAL</text>
 <text x="1388" y="507" font-size="11.5" fill="#475569">6-Class Fleet · Thermal/Power/Fan/ECC · Compat Matrix</text>
@@ -194,7 +195,7 @@
 <rect x="520" y="784" width="6" height="74" rx="3" fill="#0D9488"/>
 <rect x="536" y="796" width="36" height="24" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-opacity="0.4"/>
 <text x="554" y="812" text-anchor="middle" font-size="11" font-weight="700" fill="#115E59">LLM</text>
-<text x="582" y="813" font-size="13.5" font-weight="700" fill="#0F172A">Hosted &amp; Local LLM Providers</text>
+<text x="582" y="813" font-size="13.5" font-weight="700" fill="#0F172A" textLength="160" lengthAdjust="spacingAndGlyphs">Hosted &amp; Local LLM Providers</text>
 <rect x="750" y="794" width="130" height="18" rx="9" fill="#E2E8F0"/>
 <text x="815" y="806.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">CONFIG / LIVE-GATED</text>
 <text x="538" y="835" font-size="11.5" fill="#475569">OpenAI · Anthropic (Cache) · Gemini · Ollama · vLLM</text>
@@ -213,7 +214,7 @@
 <rect x="1390" y="698" width="6" height="74" rx="3" fill="#16A34A"/>
 <rect x="1406" y="710" width="36" height="24" rx="5" fill="#DCFCE7" stroke="#16A34A" stroke-opacity="0.4"/>
 <text x="1424" y="726" text-anchor="middle" font-size="11" font-weight="700" fill="#14532D">MEM</text>
-<text x="1452" y="727" font-size="13.5" font-weight="700" fill="#0F172A">InMemoryVectorStore + BM25 Index</text>
+<text x="1452" y="727" font-size="13.5" font-weight="700" fill="#0F172A" textLength="216" lengthAdjust="spacingAndGlyphs">InMemoryVectorStore + BM25 Index</text>
 <rect x="1690" y="708" width="100" height="18" rx="9" fill="#DCFCE7"/>
 <text x="1740" y="720.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#15803D">VERIFIED LOCAL</text>
 <text x="1408" y="749" font-size="11.5" fill="#475569">Synchronized Tenant-Scoped Upsert &amp; Delete</text>
