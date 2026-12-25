@@ -1,4 +1,4 @@
-import type { ZodType, ZodTypeDef } from 'zod';
+import type { ZodType } from 'zod';
 import { getSettings, updateSettings } from './settings';
 import { mockRequest } from './mocks';
 
@@ -60,7 +60,7 @@ export interface RequestOptions {
 
 export async function request<T>(
   path: string,
-  schema: ZodType<T, ZodTypeDef, unknown>,
+  schema: ZodType<T>,
   opts: RequestOptions = {},
 ): Promise<T> {
   const settings = getSettings();
@@ -123,7 +123,7 @@ export async function request<T>(
   return parse(path, schema, data);
 }
 
-function parse<T>(path: string, schema: ZodType<T, ZodTypeDef, unknown>, data: unknown): T {
+function parse<T>(path: string, schema: ZodType<T>, data: unknown): T {
   const result = schema.safeParse(data);
   if (!result.success) {
     throw new ValidationError(

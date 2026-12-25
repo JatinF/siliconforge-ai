@@ -3,7 +3,7 @@ import { z } from 'zod';
 export const HealthSchema = z.object({
   status: z.string(),
   version: z.string().optional(),
-  components: z.record(z.string()).optional(),
+  components: z.record(z.string(), z.string()).optional(),
 });
 export type Health = z.infer<typeof HealthSchema>;
 
@@ -109,7 +109,7 @@ export const ApprovalSchema = z.object({
   requested_by: z.string().default('system'),
   requested_at: z.string(),
   status: z.enum(['pending', 'approved', 'rejected']),
-  details: z.record(z.unknown()).optional(),
+  details: z.record(z.string(), z.unknown()).optional(),
 });
 export type Approval = z.infer<typeof ApprovalSchema>;
 export const ApprovalListSchema = z.union([
@@ -124,7 +124,7 @@ export const AuditEntrySchema = z.object({
   action: z.string(),
   resource: z.string(),
   outcome: z.enum(['success', 'failure', 'denied']).default('success'),
-  details: z.record(z.unknown()).optional(),
+  details: z.record(z.string(), z.unknown()).optional(),
 });
 export type AuditEntry = z.infer<typeof AuditEntrySchema>;
 export const AuditListSchema = z.union([
